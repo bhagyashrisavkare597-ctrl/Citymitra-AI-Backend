@@ -1,0 +1,138 @@
+
+
+/* =================================
+   CITYMITRA AI - NAVBAR DESIGN
+================================= */
+
+.navbar {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.07);
+    border-bottom: 1px solid #eaf0f8;
+}
+
+/* Brand Logo */
+.navbar .brand {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1d4ed8;
+    letter-spacing: -0.7px;
+    text-decoration: none;
+}
+
+.navbar .brand i {
+    font-size: 27px;
+    color: #2563eb;
+    margin-right: 6px;
+}
+
+/* Navigation Links */
+.navbar-nav {
+    gap: 12px;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 13px !important;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover {
+    color: #2563eb;
+}
+
+/* Underline Animation */
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 13px;
+    bottom: 3px;
+    width: 0;
+    height: 2px;
+    background: #2563eb;
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: calc(100% - 26px);
+}
+
+/* Login / Sign Up Button */
+.login-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+
+    padding: 11px 23px;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    box-shadow: 0 5px 14px rgba(37, 99, 235, 0.22);
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    color: #ffffff;
+    background: linear-gradient(135deg, #1e40af, #1e3a8a);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.30);
+}
+
+.login-btn i {
+    font-size: 17px;
+}
+
+/* Mobile Menu Button */
+.navbar-toggler {
+    border: 1px solid #dbeafe;
+    padding: 7px 10px;
+    border-radius: 8px;
+    box-shadow: none !important;
+}
+
+.navbar-toggler:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Mobile Responsive */
+@media (max-width: 991px) {
+
+    .navbar {
+        padding: 13px 5%;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+        gap: 4px;
+        padding: 18px 0;
+    }
+
+    .navbar-nav .nav-link {
+        width: 100%;
+        padding: 10px 5px !important;
+    }
+
+    .navbar-nav .nav-link::after {
+        display: none;
+    }
+
+    .login-btn {
+        margin-bottom: 12px;
+    }
+}

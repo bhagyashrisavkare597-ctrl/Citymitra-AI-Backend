@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityMitra AI - Sign Up</title>
+    <link rel="stylesheet" href="{% static 'css/signup.css' %}">
+</head>
+<body>
+
+<div class="signup-container">
+
+    <div class="signup-box">
+
+        <div class="logo">
+            <h2>📍 CityMitra AI</h2>
+            <p>Create Your Account</p>
+        </div>
+
+        <h3>Sign Up</h3>
+        <p class="subtitle">Join us and explore your city smarter!</p>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" name="fullname"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" name="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input type="tel" name="mobile"
+                       placeholder="Enter mobile number"
+                       pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="input-group">
+                <label>Select City</label>
+                <input type="text" name="city"
+                       placeholder="Enter your city" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="password"
+                       placeholder="Create password" required>
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" name="confirm_password"
+                       placeholder="Confirm password" required>
+            </div>
+
+            <button type="submit" class="signup-btn">
+                Create Account
+            </button>
+
+        </form>
+
+        <p class="login-link">
+            Already have an account?
+            <a href="/login/">Login</a>
+        </p>
+
+    </div>
+</div>
+
+</body>
+</html>
